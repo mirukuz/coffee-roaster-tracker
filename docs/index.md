@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 墨尔本咖啡烘焙商最新咖啡豆报告
-更新时间：2026-11-23 02:03:48
+更新时间：2026-11-30 03:01:17
 
 ---
 
@@ -30,7 +30,7 @@ layout: default
 
 ---
 
-## Proud Mary（19款）
+## Proud Mary（25款）
 
 | 咖啡豆名称 | 产地 | 处理法 | 价格 | 链接 |
 |-----------|------|--------|------|------|
@@ -53,6 +53,12 @@ layout: default
 | PROUD MARY SPECIALTY INSTANT COFFEE \| WILD \| Benti Nenka | Ethiopia | Natural | $25.00 / Default Title | [购买](https://proudmarycoffee.com.au/products/proud-mary-specialty-instant-coffee-wild-benti-nenka) |
 | Brazil \| Baixadao \| Yellow Bourbon \| Natural | Brazil | Natural | $37.00 / 250g | [购买](https://proudmarycoffee.com.au/products/brazil-baixadao-yellow-bourbon-natural) |
 | Panama \| Bambito Estate \| Geisha \| Washed | Panama | Natural | $93.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/panama-bambito-estate-geisha-washed-2) |
+| Honduras \| La Salvaje COE #1B \| Geisha \| Washed | Honduras / El Salvador | Natural | $115.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/honduras-la-salvaje-coe-1b-geisha-washed) |
+| Panama \| Mama Cata Estate - Toña \| Geisha \| AE Natural | Panama | Natural | $118.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/panama-mama-cata-estate-tona-geisha-ae-natural) |
+| Guatemala \| La Bolsa \| Pacamara \| Natural | Guatemala | Natural | $60.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/guatemala-la-bolsa-pacamara-natural-1) |
+| Panama \| Elida Estate - Torre \| Geisha \| ASD DRD Natural | Panama | Natural | $99.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/panama-elida-estate-torre-geisha-asd-drd-natural) |
+| Honduras \| Ovidio Gomez \| Geisha \| Honey | Honduras | Honey | $62.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/honduras-ovidio-gomez-geisha-honey) |
+| Colombia \| La Gloria #15 AFP \| Pink Bourbon \| Washed | Colombia | Washed | $37.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/new-template-country-farm-producer-variety-process-100g-copy) |
 
 ---
 
@@ -75,30 +81,27 @@ layout: default
 
 ---
 
-## Common Folk（16款）
+## Common Folk（13款）
 
 | 咖啡豆名称 | 产地 | 处理法 | 价格 | 链接 |
 |-----------|------|--------|------|------|
-| Double Apple | Colombia | Anaerobic | $26.00 / 150g | [购买](https://commonfolkcoffee.com.au/products/double-apple) |
+| Los Naranjitos | El Salvador | Natural | $28.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/los-naranjitos) |
+| La Cruz | El Salvador | Natural | $29.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/la-cruz) |
+| Double Apple | Colombia | Anaerobic | $26.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/double-apple) |
 | Sookoo Wine | Ethiopia | Anaerobic | $24.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/sookoo-wine_26) |
 | Pegasus to a Horse Race | Uganda | Natural | $27.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/pegasus-to-a-horse-race_26) |
 | Hulikere Estate | India | Anaerobic | $26.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/hulikere-estate_26) |
 | Hydro Honey | — | Honey | $29.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/hydrohoney_26) |
 | Stallion | Uganda | Washed | $29.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/stallion_26) |
-| Nesru Aba Nura | Ethiopia | Washed | $29.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/nesru-aba-nura-washed_26) |
-| Elgon Natural | Uganda | Natural | $29.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/elgon-natural_26) |
 | La Familia | Colombia | Washed | $28.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/blend-familia_25f) |
-| Refugio | Colombia | Washed | $29.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/refugio_25f) |
-| Sipi Natural | Uganda | Natural | $27.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/sipi-natural_26) |
 | Divino Niño | Colombia | Washed | $29.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/divino-nino_25ff) |
-| Mando | Tanzania | Washed | $28.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/mando_26) |
 | Café descafeinado de México | Mexico | — | $28.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/cafe-descafeinado-de-mexico_25) |
 | Filter Lucky Dip | — | — | $22.00 / Filter | [购买](https://commonfolkcoffee.com.au/products/filter-lucky-dip) |
 | Espresso Lucky Dip | — | — | $22.00 / Espresso | [购买](https://commonfolkcoffee.com.au/products/karinga-kenya) |
 
 ---
 
-## Ona Coffee（48款）
+## Ona Coffee（46款）
 
 | 咖啡豆名称 | 产地 | 处理法 | 价格 | 链接 |
 |-----------|------|--------|------|------|
@@ -126,7 +129,6 @@ layout: default
 | Instant Coffee - Mutheka Kiandu AB, Kenya, Washed | Kenya | Washed | $16.50 / Default Title | [购买](https://onacoffee.com.au/products/instant-coffee-mutheka-kiandu-kenya-washed) |
 | Instant Coffee - Raspberry Candy | — | — | $20.50 / Default Title | [购买](https://onacoffee.com.au/products/instant-coffee-candy) |
 | Instant Coffee - Unwind | Colombia | — | $17.50 / Default Title | [购买](https://onacoffee.com.au/products/instant-coffee-unwind) |
-| Kaliluni AA, Kenya, Washed | Kenya | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-kaliluni-aa-kenya-washed) |
 | Kiambu Regional PB, Kenya, Washed | Kenya | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/singleorigin-espresso-kiambu-regional-pb-kenya-washed) |
 | Kuriru AB, Kenya, Washed | Kenya | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/kuriru-ab-kenya-washed) |
 | La Huerta, Honduras, Washed | Honduras | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/filter-single-originla-huerta-honduras-washed) |
@@ -134,7 +136,7 @@ layout: default
 | Los Arcos, Guatemala, Washed | Guatemala | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-singleorigin-los-arcos-guatemala-washed) |
 | Los Pirineos Lot 07, El Salvador, Natural | El Salvador | Natural | $22.00 / 200g | [购买](https://onacoffee.com.au/products/filter-z-sof3) |
 | Maple | — | — | $17.50 / 200g | [购买](https://onacoffee.com.au/products/maple) |
-| Milk-Blend Bundle | — | — | $78.00 / 200g | [购买](https://onacoffee.com.au/products/milk-blend-bundle) |
+| Milk-Blend Bundle | — | — | $70.00 / 200g | [购买](https://onacoffee.com.au/products/milk-blend-bundle) |
 | Moku Ceremonial Matcha Latte | — | Natural | $90.00 / Default Title | [购买](https://onacoffee.com.au/products/moku-matcha) |
 | Morning Made Original Matcha Latte | — | — | $54.00 / Default Title | [购买](https://onacoffee.com.au/products/morning-made-original-matcha-latte) |
 | Morning Made Pure Matcha | — | Natural | $54.00 / Default Title | [购买](https://onacoffee.com.au/products/morning-made-pure-matcha-1) |
@@ -149,7 +151,6 @@ layout: default
 | Trifle | — | — | $27.00 / 200g | [购买](https://onacoffee.com.au/products/festive-release-milk-based-blendtrifle) |
 | Unwind | — | — | $22.00 / 200g | [购买](https://onacoffee.com.au/products/unwind) |
 | Yirgacheffe Amederaro Lot 1626, Ethiopia, Nitrogen Natural Jasper | Ethiopia | Natural | $23.75 / 200g | [购买](https://onacoffee.com.au/products/filter-yirgacheffe-amederaro-lot-1626-ethiopia-nitrogen-natural-jasper) |
-| Yirgacheffe Gelcha Kindu Lot 1426, Ethiopia, CM Natural Indigo | Ethiopia | Natural | $27.00 / 200g | [购买](https://onacoffee.com.au/products/yirgacheffe-gelcha-kindu-lot-1426-ethiopia-cm-natural-indigo) |
 
 ---
 
@@ -180,4 +181,4 @@ layout: default
 
 ---
 
-*数据质量：产地提取率 73/124 (59%) | 处理法提取率 60/124 (48%)*
+*数据质量：产地提取率 74/125 (59%) | 处理法提取率 61/125 (49%)*
