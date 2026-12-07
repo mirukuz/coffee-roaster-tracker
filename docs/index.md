@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 墨尔本咖啡烘焙商最新咖啡豆报告
-更新时间：2026-11-30 03:01:17
+更新时间：2026-12-07 02:56:48
 
 ---
 
@@ -30,7 +30,7 @@ layout: default
 
 ---
 
-## Proud Mary（25款）
+## Proud Mary（19款）
 
 | 咖啡豆名称 | 产地 | 处理法 | 价格 | 链接 |
 |-----------|------|--------|------|------|
@@ -49,20 +49,14 @@ layout: default
 | Honduras \| Nahun Fernandez \| Pacas \| Washed | Honduras | Washed | $34.00 / 250g | [购买](https://proudmarycoffee.com.au/products/honduras-nahun-fernandez-pacas-washed) |
 | Costa Rica \| Volcan Azul \| Caturra \| Natural | Costa Rica / Brazil / Mexico | Natural | $35.00 / 250g | [购买](https://proudmarycoffee.com.au/products/costa-rica-volcan-azul-caturra-natural) |
 | Nicaragua \| Buenos Aires \| Maragogipe \| Natural | Nicaragua / Brazil | Natural | $35.00 / 250g | [购买](https://proudmarycoffee.com.au/products/nicaragua-buenos-aires-maragogipe-natural) |
-| El Salvador \| Los Bellotos \| Bernardina \| Anaerobic Honey Sunset | El Salvador / Ethiopia | Anaerobic | $50.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/el-salvador-los-bellotos-bernardina-anaerobic-honey-sunset-1) |
 | PROUD MARY SPECIALTY INSTANT COFFEE \| WILD \| Benti Nenka | Ethiopia | Natural | $25.00 / Default Title | [购买](https://proudmarycoffee.com.au/products/proud-mary-specialty-instant-coffee-wild-benti-nenka) |
 | Brazil \| Baixadao \| Yellow Bourbon \| Natural | Brazil | Natural | $37.00 / 250g | [购买](https://proudmarycoffee.com.au/products/brazil-baixadao-yellow-bourbon-natural) |
-| Panama \| Bambito Estate \| Geisha \| Washed | Panama | Natural | $93.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/panama-bambito-estate-geisha-washed-2) |
-| Honduras \| La Salvaje COE #1B \| Geisha \| Washed | Honduras / El Salvador | Natural | $115.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/honduras-la-salvaje-coe-1b-geisha-washed) |
-| Panama \| Mama Cata Estate - Toña \| Geisha \| AE Natural | Panama | Natural | $118.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/panama-mama-cata-estate-tona-geisha-ae-natural) |
-| Guatemala \| La Bolsa \| Pacamara \| Natural | Guatemala | Natural | $60.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/guatemala-la-bolsa-pacamara-natural-1) |
-| Panama \| Elida Estate - Torre \| Geisha \| ASD DRD Natural | Panama | Natural | $99.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/panama-elida-estate-torre-geisha-asd-drd-natural) |
-| Honduras \| Ovidio Gomez \| Geisha \| Honey | Honduras | Honey | $62.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/honduras-ovidio-gomez-geisha-honey) |
-| Colombia \| La Gloria #15 AFP \| Pink Bourbon \| Washed | Colombia | Washed | $37.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/new-template-country-farm-producer-variety-process-100g-copy) |
+| Magic Pudding \| Limited Edition Blend | Brazil / Colombia / Panama | Natural | $24.00 / 250g | [购买](https://proudmarycoffee.com.au/products/magic-pudding-limited-edition-blend) |
+| Guatemala \| Rosma \| Geisha \| Washed | Guatemala | Washed | $50.00 / Whole Beans | [购买](https://proudmarycoffee.com.au/products/guatemala-rosma-geisha-washed) |
 
 ---
 
-## Seven Seeds（12款）
+## Seven Seeds（15款）
 
 | 咖啡豆名称 | 产地 | 处理法 | 价格 | 链接 |
 |-----------|------|--------|------|------|
@@ -78,6 +72,9 @@ layout: default
 | Asman Arianto, Indonesia | Indonesia | Washed | $27.00 / 250g | [购买](https://sevenseeds.com.au/products/asman-arianto-2026) |
 | Cold Filter Cask | — | — | $30.00 / 2L | [购买](https://sevenseeds.com.au/products/cold-filter-cask) |
 | Golden Gate Coffee Concentrate | — | — | $12.50 / 350mL | [购买](https://sevenseeds.com.au/products/coffee-concentrate-1l) |
+| Christmas Cake Espresso Blend | Ethiopia | Natural | $29.00 / 250g | [购买](https://sevenseeds.com.au/products/christmas-cake-espresso-blend2026) |
+| Santa Lucia Yellow Pacamara, Honduras | Honduras | — | $39.00 / 250g | [购买](https://sevenseeds.com.au/products/santa-lucia-yellow-pac-honduras-2026) |
+| Strawberry n' Fizz Filter Pack | — | — | $95.00 / Default Title | [购买](https://sevenseeds.com.au/products/strawberry-n-fizz-filter-pack) |
 
 ---
 
@@ -101,11 +98,12 @@ layout: default
 
 ---
 
-## Ona Coffee（46款）
+## Ona Coffee（48款）
 
 | 咖啡豆名称 | 产地 | 处理法 | 价格 | 链接 |
 |-----------|------|--------|------|------|
 | Aspen | — | — | $17.50 / 200g | [购买](https://onacoffee.com.au/products/aspen) |
+| Bridazul Lot 802, Nicaragua, Supernatural | Nicaragua | Natural | $22.00 / 200g | [购买](https://onacoffee.com.au/products/filter-single-origin-el-avion-nicaragua-cm-natural-indigo) |
 | Digital Gift Card - $100 | — | — | $100.00 / Default Title | [购买](https://onacoffee.com.au/products/digital-gift-card-100) |
 | Digital Gift Card - $150 | — | — | $150.00 / Default Title | [购买](https://onacoffee.com.au/products/digital-gift-card-150) |
 | Digital Gift Card - $200 | — | — | $200.00 / Default Title | [购买](https://onacoffee.com.au/products/digital-gift-card) |
@@ -121,6 +119,8 @@ layout: default
 | Filter Drip Bags - Irmãs Pereira Lot 153, Brazil, Natural | Brazil | Natural | $17.00 / 5x10g | [购买](https://onacoffee.com.au/products/drip-bag-filter-op1-q1) |
 | Filter Drip Bags - Raspberry Candy | — | — | $21.00 / 5x10g | [购买](https://onacoffee.com.au/products/filter-drip-bags-raspberry-candy) |
 | Filter Drip Bags - Unwind | Colombia | Natural | $18.00 / 5x10g | [购买](https://onacoffee.com.au/products/filter-drip) |
+| Finca Cuxinales, Guatemala, Anaerobic Natural | Guatemala | Anaerobic | $22.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-single-origin-espressofinca-cuxinales-guatemala-anaerobic-natural) |
+| Finca La Cruz, Honduras, Mosto Anaerobic Natural | Honduras | Anaerobic | $24.00 / 200g | [购买](https://onacoffee.com.au/products/milk-finca-la-cruz-honduras-mosto-anaerobic-natural) |
 | Gateway | — | — | $19.00 / 200g | [购买](https://onacoffee.com.au/products/gateway) |
 | Guji Mudole, Ethiopia, Supernatural | Ethiopia | Natural | $23.00 / 200g | [购买](https://onacoffee.com.au/products/filter-rare-guji-mudole-ethiopia-supernatural) |
 | Instant Coffee - Aspen | Ethiopia / Brazil / Nicaragua | Natural | $16.50 / Default Title | [购买](https://onacoffee.com.au/products/instant-coffee-aspen) |
@@ -129,12 +129,9 @@ layout: default
 | Instant Coffee - Mutheka Kiandu AB, Kenya, Washed | Kenya | Washed | $16.50 / Default Title | [购买](https://onacoffee.com.au/products/instant-coffee-mutheka-kiandu-kenya-washed) |
 | Instant Coffee - Raspberry Candy | — | — | $20.50 / Default Title | [购买](https://onacoffee.com.au/products/instant-coffee-candy) |
 | Instant Coffee - Unwind | Colombia | — | $17.50 / Default Title | [购买](https://onacoffee.com.au/products/instant-coffee-unwind) |
-| Kiambu Regional PB, Kenya, Washed | Kenya | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/singleorigin-espresso-kiambu-regional-pb-kenya-washed) |
-| Kuriru AB, Kenya, Washed | Kenya | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/kuriru-ab-kenya-washed) |
+| La Falda de Picacho Lot 2, Honduras, Washed | Honduras | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-la-falda-de-picacho-lot-2-honduras-washed) |
 | La Huerta, Honduras, Washed | Honduras | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/filter-single-originla-huerta-honduras-washed) |
-| La Merced, Guatemala, Natural | Guatemala | Natural | $22.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-singleorigin-la-merced-guatemala-natural) |
 | Los Arcos, Guatemala, Washed | Guatemala | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-singleorigin-los-arcos-guatemala-washed) |
-| Los Pirineos Lot 07, El Salvador, Natural | El Salvador | Natural | $22.00 / 200g | [购买](https://onacoffee.com.au/products/filter-z-sof3) |
 | Maple | — | — | $17.50 / 200g | [购买](https://onacoffee.com.au/products/maple) |
 | Milk-Blend Bundle | — | — | $70.00 / 200g | [购买](https://onacoffee.com.au/products/milk-blend-bundle) |
 | Moku Ceremonial Matcha Latte | — | Natural | $90.00 / Default Title | [购买](https://onacoffee.com.au/products/moku-matcha) |
@@ -150,11 +147,13 @@ layout: default
 | Thageini Lot 2226, Kenya, CM Washed Indigo | Kenya | Washed | $36.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-reserve-z-rsoe1) |
 | Trifle | — | — | $27.00 / 200g | [购买](https://onacoffee.com.au/products/festive-release-milk-based-blendtrifle) |
 | Unwind | — | — | $22.00 / 200g | [购买](https://onacoffee.com.au/products/unwind) |
+| Yirgacheffe Amederaro Konga G1, Ethiopia, Washed | Ethiopia | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/espresso-single-origin-bruma-colombia-washed) |
 | Yirgacheffe Amederaro Lot 1626, Ethiopia, Nitrogen Natural Jasper | Ethiopia | Natural | $23.75 / 200g | [购买](https://onacoffee.com.au/products/filter-yirgacheffe-amederaro-lot-1626-ethiopia-nitrogen-natural-jasper) |
+| Yirgacheffe Koke Shalaye G1, Ethiopia, Washed | Ethiopia | Washed | $22.00 / 200g | [购买](https://onacoffee.com.au/products/filter-single-origin-yirgacheffe-koke-shalaye-g1-ethiopia-washed) |
 
 ---
 
-## Padre Coffee（20款）
+## Padre Coffee（19款）
 
 | 咖啡豆名称 | 产地 | 处理法 | 价格 | 链接 |
 |-----------|------|--------|------|------|
@@ -173,12 +172,11 @@ layout: default
 | Hot Shot Coffee Pods - Decaf Organic | Mexico | — | $35.00 / 30 Pack | [购买](https://padrecoffee.com.au/products/hot-shot-coffee-pods-decaf-organic) |
 | Burundi, Bumba - Single Origin Espresso | Burundi | — | $30.00 / 250g | [购买](https://padrecoffee.com.au/products/burundi-bumba-single-origin-espresso) |
 | Burundi, Bumba - Single Origin Filter | Burundi | — | $30.00 / 250g | [购买](https://padrecoffee.com.au/products/burundi-bumba-single-origin-filter) |
-| Costa Rica, Las Lajas Alma Negra - Single Origin Filter | Costa Rica | — | $30.00 / 250g | [购买](https://padrecoffee.com.au/products/costa-rica-las-lajas-alma-negra-single-origin-filter) |
-| Costa Rica, Las Lajas Alma Negra - Single Origin Espresso | Costa Rica | — | $30.00 / 250g | [购买](https://padrecoffee.com.au/products/costa-rica-las-lajas-alma-negra-single-origin-espresso) |
 | Colombia, Angie Hernandez Super Decaf - Limited Edition Omni | Colombia | — | $37.00 / 250g | [购买](https://padrecoffee.com.au/products/colombia-angie-hernandez-super-decaf-limited-edition-omni) |
 | Ethiopia, Kayon Mountain Farm - Single Origin Espresso | Ethiopia | — | $26.00 / 250g | [购买](https://padrecoffee.com.au/products/ethiopia-kayon-mountain-farm-single-origin-espresso) |
 | Ethiopia, Kayon Mountain Farm - Single Origin Filter | Ethiopia | — | $26.00 / 250g | [购买](https://padrecoffee.com.au/products/ethiopia-kayon-mountain-farm-single-origin-filter) |
+| Summer Spritz Limited Blend | — | — | $26.00 / 250g | [购买](https://padrecoffee.com.au/products/summer-spritz-2027-limited-blend) |
 
 ---
 
-*数据质量：产地提取率 74/125 (59%) | 处理法提取率 61/125 (49%)*
+*数据质量：产地提取率 70/123 (57%) | 处理法提取率 58/123 (47%)*
